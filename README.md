@@ -1,2 +1,6 @@
 # Simulation-of-Solar-and-Wind-Power-Homer-Pro
-This study provides a detailed site-specific analysis of hybrid solar PV/wind power generation for Alma, Quebec (latitude 48.55° N, longitude 71.65° W), using HOMER Energy Pro simulation software.
+This study provides a detailed site-specific analysis of hybrid solar PV/wind power generation for Alma, Quebec (latitude 48.55° N, longitude 71.65° W), using HOMER Energy Pro simulation software. The study delves into the feasibility analysis of the proposed commercial system, comparing its economic performance with the simulation results obtained from HOMER Energy Pro. This comparison highlights the practical benefits and potential challenges of implementing the hybrid system in a real-world scenario.
+The analysis is centred around two case scenarios to assess the viability and efficiency of different hybrid configurations. Case 1 includes 1 kW PV panels, a 10-kW wind turbine, a 50-kW diesel generator, and a 1 kWh battery storage device. Case 2 comprises 1 kW PV panels, a 100-kW wind turbine, an auto-sized generator, and a 1 kWh battery storage device. Both cases were evaluated with varying fuel costs, resulting in diverse economic metrics and energy production data. This comprehensive assessment enabled the identification of the most cost-efficient, environmentally friendly, and optimal renewable energy system tailored to the specific conditions of Alma, Quebec.
+
+## Screenshots
+<img width="666" height="247" alt="image" src="https://github.com/user-attachments/assets/4198fb1b-7319-45be-a244-708f524e143c" />
